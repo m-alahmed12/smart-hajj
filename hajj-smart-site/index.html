@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حج ذكي | Smart Hajj</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">
+      <div class="logo-icon">⌖</div>
+      <div>
+        <h2 data-ar="حج ذكي" data-en="Smart Hajj">حج ذكي</h2>
+        <span>Smart Pilgrim Services</span>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
+      <a href="#products" data-ar="المنتجات" data-en="Products">المنتجات</a>
+      <a href="#how" data-ar="طريقة العمل" data-en="How It Works">طريقة العمل</a>
+      <a href="#team" data-ar="الفريق" data-en="Team">الفريق</a>
+      <a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+    </nav>
+
+    <button class="lang-btn" onclick="toggleLang()">English</button>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <span class="badge" data-ar="رحلة آمنة ومنظمة بتقنيات ذكية" data-en="A safer and smarter Hajj journey">رحلة آمنة ومنظمة بتقنيات ذكية</span>
+        <h1 data-ar="منصة متكاملة لخدمة الحجاج بذكاء وسهولة" data-en="An integrated smart platform for pilgrims">منصة متكاملة لخدمة الحجاج بذكاء وسهولة</h1>
+        <p data-ar="نقدم حلولًا ذكية تشمل السوار الصحي، التتبع المباشر، حجز عربات الجولف، الدفع الإلكتروني، أرقام الطوارئ، وإدارة بيانات الحجاج في تجربة واحدة سهلة الاستخدام." data-en="We provide smart solutions including health wristbands, live tracking, golf cart booking, digital payment, emergency numbers, and secure pilgrim data management in one simple experience.">
+          نقدم حلولًا ذكية تشمل السوار الصحي، التتبع المباشر، حجز عربات الجولف، الدفع الإلكتروني، أرقام الطوارئ، وإدارة بيانات الحجاج في تجربة واحدة سهلة الاستخدام.
+        </p>
+        <div class="hero-buttons">
+          <a href="#services" class="btn primary" data-ar="استعرض الخدمات" data-en="Explore Services">استعرض الخدمات</a>
+          <a href="#contact" class="btn secondary" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</a>
+        </div>
+
+        <div class="stats">
+          <div data-ar="تتبع مباشر" data-en="Live Tracking">تتبع مباشر</div>
+          <div data-ar="تنبيه فوري" data-en="Instant Alert">تنبيه فوري</div>
+          <div data-ar="دفع آمن" data-en="Secure Payment">دفع آمن</div>
+          <div data-ar="عربي وإنجليزي" data-en="Arabic & English">عربي وإنجليزي</div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <img src="images/smart-band-banner.jpg" alt="Smart Hajj Wristband">
+        <div class="mini-panel">
+          <div>❤️ <b>72 bpm</b></div>
+          <div>📍 <b>GPS</b></div>
+          <div>🚨 <b>SOS</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="section-title">
+      <span>SMART HAJJ SERVICES</span>
+      <h2 data-ar="خدمات المنصة" data-en="Platform Services">خدمات المنصة</h2>
+      <p data-ar="كل ما يحتاجه الحاج في تطبيق واحد منظم وواضح." data-en="Everything pilgrims need in one organized and easy-to-use platform.">كل ما يحتاجه الحاج في تطبيق واحد منظم وواضح.</p>
+    </div>
+
+    <div class="grid services-grid">
+      <div class="card"><div class="icon">📍</div><h3 data-ar="تتبع مباشر" data-en="Live Tracking">تتبع مباشر</h3><p data-ar="تحديد موقع الحاج أو المركبة بشكل مباشر لتقليل الضياع وتحسين التنظيم." data-en="Live location tracking for pilgrims or carts to reduce loss and improve organization.">تحديد موقع الحاج أو المركبة بشكل مباشر لتقليل الضياع وتحسين التنظيم.</p></div>
+      <div class="card"><div class="icon">💓</div><h3 data-ar="مراقبة المؤشرات الحيوية" data-en="Health Monitoring">مراقبة المؤشرات الحيوية</h3><p data-ar="متابعة نبض القلب، الأكسجين، ودرجة الحرارة عبر السوار الذكي." data-en="Monitor heart rate, oxygen level, and temperature using the smart wristband.">متابعة نبض القلب، الأكسجين، ودرجة الحرارة عبر السوار الذكي.</p></div>
+      <div class="card"><div class="icon">🚨</div><h3 data-ar="تنبيه طوارئ فوري" data-en="Instant SOS Alert">تنبيه طوارئ فوري</h3><p data-ar="إرسال نداء استغاثة سريع مع الموقع الحالي للحاج عند الحاجة." data-en="Send an emergency alert with the pilgrim’s current location when needed.">إرسال نداء استغاثة سريع مع الموقع الحالي للحاج عند الحاجة.</p></div>
+      <div class="card"><div class="icon">☁️</div><h3 data-ar="نظام سحابي آمن" data-en="Secure Cloud System">نظام سحابي آمن</h3><p data-ar="حفظ بيانات الحجاج بشكل آمن مع لوحات متابعة وتحليل ذكي." data-en="Secure data storage with dashboards and smart analytics.">حفظ بيانات الحجاج بشكل آمن مع لوحات متابعة وتحليل ذكي.</p></div>
+      <div class="card"><div class="icon">☎️</div><h3 data-ar="دليل الطوارئ والسفارات" data-en="Emergency & Embassy Guide">دليل الطوارئ والسفارات</h3><p data-ar="أرقام مهمة للحجاج مع تحديث مباشر وتحديد موقع أقرب جهة مساعدة." data-en="Important numbers with live updates and nearest assistance location.">أرقام مهمة للحجاج مع تحديث مباشر وتحديد موقع أقرب جهة مساعدة.</p></div>
+      <div class="card"><div class="icon">🌐</div><h3 data-ar="دعم متعدد اللغات" data-en="Multilingual Support">دعم متعدد اللغات</h3><p data-ar="واجهة عربية وإنجليزية تسهل استخدام الخدمة للحجاج من مختلف الدول." data-en="Arabic and English interface for pilgrims from different countries.">واجهة عربية وإنجليزية تسهل استخدام الخدمة للحجاج من مختلف الدول.</p></div>
+    </div>
+  </section>
+
+  <section id="products" class="products">
+    <div class="section-title light">
+      <span>PRODUCTS</span>
+      <h2 data-ar="المنتجات الرئيسية" data-en="Main Products">المنتجات الرئيسية</h2>
+      <p data-ar="منتجات وخدمات قابلة للبيع أو الحجز مباشرة من الموقع." data-en="Products and services that can be sold or booked directly from the website.">منتجات وخدمات قابلة للبيع أو الحجز مباشرة من الموقع.</p>
+    </div>
+
+    <div class="grid product-grid">
+      <div class="product-card">
+        <img src="images/smart-band.jpg" alt="Smart Wristband">
+        <div class="product-body">
+          <span class="price">20 SAR</span>
+          <h3 data-ar="سوار الحج الذكي" data-en="Smart Hajj Wristband">سوار الحج الذكي</h3>
+          <ul>
+            <li data-ar="تتبع مباشر" data-en="Live tracking">تتبع مباشر</li>
+            <li data-ar="نبض القلب والأكسجين" data-en="Heart rate & oxygen">نبض القلب والأكسجين</li>
+            <li data-ar="زر SOS" data-en="SOS button">زر SOS</li>
+            <li data-ar="ربط مع النظام السحابي" data-en="Cloud system integration">ربط مع النظام السحابي</li>
+          </ul>
+          <button data-ar="اطلب الآن" data-en="Order Now">اطلب الآن</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/golf-cart.jpg" alt="Golf Cart">
+        <div class="product-body">
+          <span class="price" data-ar="من 200 SAR" data-en="From 200 SAR">من 200 SAR</span>
+          <h3 data-ar="حجز عربات الجولف" data-en="Golf Cart Booking">حجز عربات الجولف</h3>
+          <ul>
+            <li data-ar="تحديد أقرب عربة" data-en="Nearest cart selection">تحديد أقرب عربة</li>
+            <li data-ar="جدولة الموعد" data-en="Schedule booking">جدولة الموعد</li>
+            <li data-ar="موقع الاستلام" data-en="Pickup location">موقع الاستلام</li>
+            <li data-ar="دفع إلكتروني" data-en="Online payment">دفع إلكتروني</li>
+          </ul>
+          <button data-ar="احجز الآن" data-en="Book Now">احجز الآن</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="images/payment.jpg" alt="Payment">
+        <div class="product-body">
+          <span class="price" data-ar="حسب الخدمة" data-en="By service">حسب الخدمة</span>
+          <h3 data-ar="باقة الدفع والخدمات" data-en="Payment & Services Package">باقة الدفع والخدمات</h3>
+          <ul>
+            <li>mada</li>
+            <li>Visa</li>
+            <li>Apple Pay</li>
+            <li data-ar="إيصال فوري" data-en="Instant receipt">إيصال فوري</li>
+          </ul>
+          <button data-ar="اختر الخدمة" data-en="Choose Service">اختر الخدمة</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="section">
+    <div class="how-box">
+      <h2 data-ar="كيف يعمل النظام؟" data-en="How the System Works">كيف يعمل النظام؟</h2>
+      <div class="steps">
+        <div><span>01</span><b data-ar="تسجيل بيانات الحاج" data-en="Register pilgrim data">تسجيل بيانات الحاج</b></div>
+        <div><span>02</span><b data-ar="ربط السوار أو اختيار الخدمة" data-en="Connect wristband or choose service">ربط السوار أو اختيار الخدمة</b></div>
+        <div><span>03</span><b data-ar="تحديد الموقع والموعد" data-en="Select location and time">تحديد الموقع والموعد</b></div>
+        <div><span>04</span><b data-ar="الدفع واستلام التأكيد" data-en="Pay and receive confirmation">الدفع واستلام التأكيد</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" class="section team-section">
+    <div class="section-title">
+      <h2 data-ar="فريق المشروع" data-en="Project Team">فريق المشروع</h2>
+    </div>
+    <div class="grid team-grid">
+      <div class="team-card"><h3 data-ar="عمر القحطاني" data-en="Omar Alqahtani">عمر القحطاني</h3><p data-ar="الرئيس التنفيذي" data-en="CEO">الرئيس التنفيذي</p></div>
+      <div class="team-card"><h3 data-ar="فيصل المطيري" data-en="Faisal Almutairi">فيصل المطيري</h3><p data-ar="منسق العمليات والعلاقات العامة" data-en="Operations & PR Coordinator">منسق العمليات والعلاقات العامة</p></div>
+      <div class="team-card"><h3 data-ar="محمد العزي" data-en="Mohammed Alenzi">محمد العزي</h3><p data-ar="مسؤول الحلول البرمجية والتقنية" data-en="Software & Technical Solutions">مسؤول الحلول البرمجية والتقنية</p></div>
+      <div class="team-card"><h3 data-ar="محمد الأحمد" data-en="Mohammed Alahmed">محمد الأحمد</h3><p data-ar="المسؤول المالي" data-en="Financial Manager">المسؤول المالي</p></div>
+      <div class="team-card"><h3 data-ar="معاذ العطي" data-en="Muath Alati">معاذ العطي</h3><p data-ar="مدير التسويق والتطوير" data-en="Marketing & Development Manager">مدير التسويق والتطوير</p></div>
+      <div class="team-card"><h3 data-ar="فهد بوسودة" data-en="Fahad Bosodah">فهد بوسودة</h3><p data-ar="مسؤول الخدمات اللوجستية والصيانة" data-en="Logistics & Maintenance">مسؤول الخدمات اللوجستية والصيانة</p></div>
+      <div class="team-card"><h3 data-ar="محمد الشامري" data-en="Mohammed Alshammari">محمد الشامري</h3><p data-ar="مسؤول العلاقات الخارجية" data-en="External Relations">مسؤول العلاقات الخارجية</p></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div>
+      <h2 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h2>
+      <p data-ar="موقع احترافي يعرض فكرة حج ذكي بشكل قوي للمستثمرين والعملاء والجهات الداعمة." data-en="A professional website that presents Smart Hajj strongly for investors, customers, and supporting entities.">موقع احترافي يعرض فكرة حج ذكي بشكل قوي للمستثمرين والعملاء والجهات الداعمة.</p>
+    </div>
+    <form>
+      <input type="text" placeholder="الاسم | Name">
+      <input type="text" placeholder="رقم الجوال | Phone">
+      <textarea placeholder="رسالتك | Message"></textarea>
+      <button type="button" data-ar="إرسال" data-en="Send">إرسال</button>
+    </form>
+  </section>
+
+  <footer>
+    <p data-ar="© 2026 حج ذكي — جميع الحقوق محفوظة" data-en="© 2026 Smart Hajj — All rights reserved">© 2026 حج ذكي — جميع الحقوق محفوظة</p>
+  </footer>
+
+  <script>
+    let currentLang = "ar";
+
+    function toggleLang() {
+      currentLang = currentLang === "ar" ? "en" : "ar";
+      document.documentElement.lang = currentLang;
+      document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+      document.querySelector(".lang-btn").textContent = currentLang === "ar" ? "English" : "العربية";
+
+      document.querySelectorAll("[data-ar]").forEach(el => {
+        el.textContent = el.dataset[currentLang];
+      });
+    }
+  </script>
+</body>
+</html>
